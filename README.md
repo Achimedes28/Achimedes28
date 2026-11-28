@@ -3,11 +3,13 @@
 **Data & Operations Analyst** · Bandung, Indonesia
 [LinkedIn](https://www.linkedin.com/in/novaldi/) · [Email](mailto:novaldiramadhan28@gmail.com)
 
-I work in digital transaction operations at SLTR Group (since November 2023), where I monitor around 99,000 transactions a day across 45+ B2B partners, reconcile internal records against partner and biller data, and investigate mismatches and recurring errors. I have a Computer Science degree from Telkom University and use SQL, Python, Excel and BI tools to turn operational data into reports and decisions.
+I spent three years (Nov 2023 – Nov 2026) in digital transaction operations at SLTR Group, a PPOB company, where I monitored around 99,000 transactions a day across 45+ B2B partners, reconciled internal records against partner and biller data, and investigated mismatches and recurring errors. I have a Computer Science degree from Telkom University and use SQL, Python, Excel and BI tools to turn operational data into reports and decisions.
 
-Looking for roles as a Data Analyst, Operations Data Analyst or Reconciliation Analyst, especially in fintech and payments.
+I am also the founder of [Vektora Project](https://vektoraproject.com), an early-stage software and data services venture with its first client, and I run my family's boarding house.
 
-## What I work on
+**Open to work:** Data Analyst, Data Operations, Reconciliation or Payment Operations roles, especially in fintech and payments. Available to start immediately.
+
+## What I worked on at SLTR Group
 
 - **Transaction monitoring:** tracking daily volume, success rates, timeouts and error patterns
 - **Reconciliation:** matching internal transaction records with partner and biller settlement data, and finding the cause of each mismatch
@@ -17,7 +19,7 @@ Looking for roles as a Data Analyst, Operations Data Analyst or Reconciliation A
 
 ## Tools
 
-SQL (SQLite) · Python (pandas, NumPy, scikit-learn, matplotlib, seaborn) · Excel and Google Sheets · Power BI (Power Query, DAX) · Tableau
+SQL (SQLite) · Python (pandas, NumPy, scikit-learn, matplotlib, seaborn) · Excel and Google Sheets · Power BI (Power Query) · Tableau
 
 ## Projects
 
@@ -67,8 +69,12 @@ Google Data Analytics case study on Fitbit data from 35 users.
 
 ## Experience
 
-- **Partner Service Officer**, SLTR Group (Nov 2023 – present)
-  Transaction monitoring, reconciliation reports, mismatch investigation, and maintenance of commercial data (deposits, inventory, COGS, pricing).
+- **Founder**, Vektora Project, Bandung (Sep 2026 – present)
+  Early-stage venture for ERP implementation, internal business applications and reporting dashboards for small and mid-sized businesses. Built Vinadodita, a boarding-house management web app now used in daily operations; first client is a Bandung-based business.
+- **Property Manager**, Vinadodita Boarding House, family business (2026 – present)
+  Day-to-day management of the family boarding house, run with the Vinadodita web app.
+- **Partner Service Officer**, SLTR Group, Tangerang (Nov 2023 – Nov 2026)
+  Partner and customer complaint handling, transaction monitoring, twice-weekly reconciliation reports, mismatch investigation with IT, and maintenance of commercial data (deposits, inventory, COGS, pricing).
 - **System Analyst Intern**, DISKOMINFO Salatiga (Jul – Aug 2023)
   Mapped public service workflows into flowcharts and supported SOP and documentation work.
 
