@@ -1,9 +1,9 @@
 # Novaldi Ramadhan Waluyo (Rama)
 
-**Data & Operations Analyst** · Bandung, Indonesia
+**Data & Transaction Operations · Reconciliation** · Bandung, Indonesia
 [LinkedIn](https://www.linkedin.com/in/novaldi/) · [Email](mailto:novaldiramadhan28@gmail.com)
 
-I spent three years (Nov 2023 – Nov 2026) in digital transaction operations at SLTR Group, a PPOB company, where I monitored around 99,000 transactions a day across 45+ B2B partners, reconciled internal records against partner and biller data, and investigated mismatches and recurring errors. I have a Computer Science degree from Telkom University and use SQL, Python, Excel and BI tools to turn operational data into reports and decisions.
+I spent three years (Nov 2023 – Nov 2026) as a Partner Service Officer at SLTR Group, a PPOB company. The role combined partner and customer complaint handling with hands-on transaction data work: monitoring around 99,000 transactions a day across 45+ partners, reconciling internal records against partner and biller data, and investigating failed and mismatched transactions with IT. I have a Computer Science degree from Telkom University and am building my analytics skills (SQL, Python, Power BI, Tableau) through the portfolio projects below.
 
 I am also the founder of [Vektora Project](https://vektoraproject.com), an early-stage software and data services venture with its first client, and I run my family's boarding house.
 
