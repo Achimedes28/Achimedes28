@@ -40,7 +40,7 @@ Cohort and RFM analysis of 805,549 cleaned transactions from 5,878 customers (UC
 - On average only 21% of customers bought again in the month after their first order, so the second purchase is the main retention gap.
 - Champions and Loyal Customers were 43% of customers but 85% of revenue.
 - The At Risk segment (683 customers, about a year without an order) had spent £1.71M, making it the clearest win-back target.
-- **Tools:** SQL, Python, Tableau, PowerPoint
+- **Tools:** SQL, Python, Power BI, Tableau, PowerPoint
 
 ### Gas Pipeline Anomaly Detection with Ensemble Learning (ICICyTA 2024)
 
